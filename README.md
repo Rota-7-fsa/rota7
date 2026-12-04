@@ -6,7 +6,7 @@ Aplicação web progressiva (PWA) de cardápio digital e autoatendimento para re
 
 ### Funcionalidades
 
-* **Cardápio Completo Pré-Cadastrado:** 16 pratos e bebidas distribuídos em 4 categorias (*Entradas*, *Pratos Principais*, *Sobremesas* e *Bebidas*), com preços, descrições e selos nutricionais (*Sem Glúten*, *Zero Lactose* e *Vegano*).
+* **Cardápio Completo Pré-Cadastrado:** 16 pratos e bebidas distribuídos em 4 categorias (*Entradas*, *Pratos Principais*, *Sobremesas* e *Bebidas*), com preços, descrições e selos nutricionais (*Sem Glúten*, *Zero Lactose* e *Vegano*)
 
 
 * **Busca Inteligente e Filtros:** Pesquisa em tempo real (com normalização de acentos e letras maiúsculas/minúsculas) combinada com filtros por categoria e lista de favoritos.
